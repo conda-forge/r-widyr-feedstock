@@ -3,7 +3,7 @@
 
 package:
   name: r-widyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d61906589bfd24ff3e4cb0db7a1be5e337a1057dbdaeffbbc2faba4c35046014
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
